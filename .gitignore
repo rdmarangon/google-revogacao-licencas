@@ -1,0 +1,30 @@
+# ==========================================================================
+# SEGREDOS E DADOS SENSÍVEIS — NUNCA COMMITAR
+# ==========================================================================
+# Chave da service account (private_key) fica em secrets/.
+secrets/
+
+# Dados gerados pelos scripts: caches (e-mails de ~50k usuários = PII) e CSVs.
+data/
+
+# .env com o e-mail do admin / configs
+.env
+
+# ==========================================================================
+# Python
+# ==========================================================================
+__pycache__/
+*.pyc
+*.pyo
+
+# virtualenv (README instrui criar dentro do projeto)
+venv/
+.venv/
+env/
+
+# ==========================================================================
+# Logs
+# ==========================================================================
+*.log
+logs/
+log/
